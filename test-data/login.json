@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "employee": {
+    "firstName": "lakhmi",
+    "lastName": "kanth"
+  }
+}
